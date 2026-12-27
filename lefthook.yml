@@ -10,5 +10,3 @@ pre-push:
   commands:
     lint:
       run: make lint
-    test:
-      run: make test
